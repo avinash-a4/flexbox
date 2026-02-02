@@ -1,0 +1,101 @@
+/* boiler plte of css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+
+}
+
+h1{
+    color: red;
+}
+
+p{
+    color: orange;
+}
+
+/* #a{
+    this is for id
+}
+
+.a{
+    this is for class
+} */
+
+/* understanding width and height */
+
+/* margin --> which gives space from all the four sides
+margic left --> will give space only from left side
+margin right = will guve from only right 
+margin top = will give margin only from top 
+marigin bottom = will give margin from only bottom side */
+
+/* margin: top right left bottom; */
+
+/* padding makes space under the element */
+
+/* #main{
+    background-image: url(https://images.unsplash.com/photo-1769596569191-af3209b603c2?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: bottom;
+} */
+
+
+/* understanding position absolute
+position relative */
+/* position absolute antey paiki velthadhi appudu manam top inka left use chesi ekkadikaina move cheyochu 
+only under the box eh move cheyyali antey kindh box ni relative cheyyali paina unnadhi absolute cheyyali anthey simple */
+
+/* #car1{
+    width: 100px;
+    height: 120px;
+    background-color: red;
+}
+#car2{
+    position: absolute;
+    width: 110px;
+    height: 90px;
+    background-color: blueviolet;
+}
+#car3{
+    width: 130px;
+    height: 110px;
+    background-color: burlywood;
+} */
+
+/* flexbox */
+/* top to bottom -->align items ---> height
+left to right --> justify ::content--> width */
+
+
+#box1{
+    width: 500px;
+    height: 500px;
+    background-color: grey;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#box2{
+    width: 100px;
+    height: 110px;
+    background-color: red;
+}
+#box3{
+    width: 100px;
+    height: 120px;
+    background-color: blue;
+}
+#box4{
+    width: 100px;
+    height: 130px;
+    background-color: greenyellow;
+}
+
+
+

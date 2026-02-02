@@ -1,0 +1,39 @@
+h1{
+    color: red;
+}
+
+
+/* universal selector */
+*{
+    background-color: aqua;
+    font-weight: bold;
+    text-align: center;
+}
+/* element selector */
+h4{
+    color: pink;
+}
+
+/* class selector */
+.classname{
+    color: blue;
+}
+
+/* id selector */
+
+#id1{
+    color: blueviolet;
+}
+
+/* group selector */
+h2,h3,h5,h6{
+    color: chocolate;
+}
+
+/* attribute selector */
+input[type="text"]{
+    border: 2px solid green; 
+}
+
+/* pseudo selector */
+
